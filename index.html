@@ -1,561 +1,561 @@
-    <!DOCTYPE html>
-    <html lang="ru">
-    <head>
-        <meta charset="UTF-8">
-        <meta name="viewport" content="width=device-width, initial-scale=1.0">
-        <title>Виртуальная экскурсия | Технические музеи Узбекистана</title>
-        <link rel="stylesheet" href="style.css">
-        <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
-    </head>
-    <body>
+<!DOCTYPE html>
+<html lang="ru">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Виртуальная экскурсия | Технические музеи Узбекистана</title>
+    <link rel="stylesheet" href="style.css">
+    <link href="https://fonts.googleapis.com/css2?family=Montserrat:wght@400;600;700;800;900&family=Plus+Jakarta+Sans:wght@400;500;600;700&display=swap" rel="stylesheet">
+</head>
+<body>
 
-        <div class="bg-glow glow-1"></div>
-        <div class="bg-glow glow-2"></div>
+    <div class="bg-glow glow-1"></div>
+    <div class="bg-glow glow-2"></div>
 
-        <!-- Навигационная панель -->
-        <header class="navbar">
-            <div class="container nav-container">
-                <div class="logo">
-                    <div class="logo-box">⚙️</div>
-                    <div>
-                        <h1>ТЕХНО-ГИД <span class="accent-text">UZ</span></h1>
-                        <p>СОР-2 • Русский язык (РКИ) • 9 класс</p>
-                    </div>
-                </div>
-                <nav>
-                    <ul class="nav-links">
-                        <li><a href="#about">О проекте</a></li>
-                        <li><a href="#museums">Музеи</a></li>
-                        <li><a href="#exhibits">Экспонаты</a></li>
-                        <li><a href="#guide-speech">Речь гида</a></li>
-                        <li><a href="#booklet">Буклет</a></li>
-                        <li><a href="#quiz">Викторина</a></li>
-                    </ul>
-                </nav>
-                <button id="theme-toggle" class="btn-theme" title="Сменить тему">
-                    <span id="theme-icon">🌙</span>
-                </button>
-            </div>
-        </header>
-
-        <!-- Главный баннер -->
-        <section class="hero">
-            <div class="hero-overlay"></div>
-            <div class="container hero-content">
-                <div class="badge-pill">
-                    <span class="pulse-dot"></span>
-                    Виртуальная экскурсия 2026–2027
-                </div>
-                <h2>Путешествие в мир <span class="gradient-text">техники и истории</span> Узбекистана</h2>
-                <p>Добро пожаловать на интерактивную онлайн-экскурсию! Исследуйте легендарные паровозы, ретро-автомобили и законы физики в двух главных технических музеях Ташкента.</p>
-                
-                <div class="hero-buttons">
-                    <a href="#museums" class="btn-primary">Начать экскурсию 🚀</a>
-                    <a href="#booklet" class="btn-glass">Открыть буклет туриста 📄</a>
-                </div>
-
-                <div class="hero-stats-grid">
-                    <div class="stat-card">
-                        <h3>2</h3>
-                        <p>Крупнейших музея</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3>50+</h3>
-                        <p>Редких экспонатов</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3>1989</h3>
-                        <p>Год основания ж/д музея</p>
-                    </div>
-                    <div class="stat-card">
-                        <h3>100%</h3>
-                        <p>Интерактивный формат</p>
-                    </div>
+    <!-- Навигационная панель -->
+    <header class="navbar">
+        <div class="container nav-container">
+            <div class="logo">
+                <div class="logo-box">⚙️</div>
+                <div>
+                    <h1>ТЕХНО-ГИД <span class="accent-text">UZ</span></h1>
+                    <p>СОР-2 • Русский язык (РКИ) • 9 класс</p>
                 </div>
             </div>
-        </section>
+            <nav>
+                <ul class="nav-links">
+                    <li><a href="#about">О проекте</a></li>
+                    <li><a href="#museums">Музеи</a></li>
+                    <li><a href="#exhibits">Экспонаты</a></li>
+                    <li><a href="#guide-speech">Речь гида</a></li>
+                    <li><a href="#booklet">Буклет</a></li>
+                    <li><a href="#quiz">Викторина</a></li>
+                </ul>
+            </nav>
+            <button id="theme-toggle" class="btn-theme" title="Сменить тему">
+                <span id="theme-icon">🌙</span>
+            </button>
+        </div>
+    </header>
 
-        <!-- О проекте -->
-        <section id="about" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">СТРУКТУРА РАБОТЫ</span>
-                    <h2>Как устроена наша экскурсия</h2>
-                    <p>Командный исследовательский проект учеников 9 класса</p>
-                </div>
-                <div class="grid-3">
-                    <div class="card feature-card">
-                        <div class="icon-circle blue-grad">📚</div>
-                        <h3>1. Подборка материала</h3>
-                        <p>Мы собрали точные исторические даты, архивные факты, адреса и технические характеристики уникальных машин Узбекистана.</p>
-                    </div>
-                    <div class="card feature-card">
-                        <div class="icon-circle gold-grad">🎙️</div>
-                        <h3>2. Выступление гидов</h3>
-                        <p>Каждый участник команды выступает в роли экскурсовода, проводит виртуальных туристов по залам и отвечает на вопросы.</p>
-                    </div>
-                    <div class="card feature-card">
-                        <div class="icon-circle purple-grad">🎨</div>
-                        <h3>3. Памятный буклет</h3>
-                        <p>Мы создали стильный цифровой путеводитель, который можно распечатать на бумаге и раздать всем гостям экскурсии.</p>
-                    </div>
-                </div>
+    <!-- Главный баннер -->
+    <section class="hero">
+        <div class="hero-overlay"></div>
+        <div class="container hero-content">
+            <div class="badge-pill">
+                <span class="pulse-dot"></span>
+                Виртуальная экскурсия 2026–2027
             </div>
-        </section>
-
-        <!-- Раздел Музеев -->
-        <section id="museums" class="section bg-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">МАРШРУТ ЭКСКУРСИИ</span>
-                    <h2>Два легендарных музея Ташкента</h2>
-                    <p>Переключайтесь между музеями, чтобы изучить их историю, этажи и коллекции</p>
-                </div>
-
-                <div class="tabs-wrapper">
-                    <div class="tabs">
-                        <button class="tab-btn active" data-tab="polytech">🏛️ Политехнический музей</button>
-                        <button class="tab-btn" data-tab="railway">🚂 Музей ж/д техники</button>
-                    </div>
-                </div>
-
-                <!-- Контент 1: Политехнический музей -->
-                <div id="polytech" class="tab-content active">
-                    <div class="museum-showcase">
-                        <div class="museum-info">
-                            <div class="museum-badge">Открыт в 2015 году • 3 этажа науки</div>
-                            <h3>Ташкентский политехнический музей</h3>
-                            <p class="museum-lead">Современный интерактивный научный центр в самом сердце столицы, где историю техники можно не только увидеть, но и протестировать своими руками.</p>
-                            
-                            <div class="info-items">
-                                <div class="info-row">
-                                    <span class="info-icon">📍</span>
-                                    <div>
-                                        <strong>Адрес и режим работы:</strong>
-                                        <p>ул. Амира Темура, 13 (рядом со сквером). Вт–Вс с 10:00 до 18:00.</p>
-                                    </div>
-                                </div>
-                                <div class="info-row">
-                                    <span class="info-icon">🚗</span>
-                                    <div>
-                                        <strong>1 этаж — История мирового автопрома:</strong>
-                                        <p>Ретро-автомобили ГАЗ-М20 «Победа», «Москвич-400», первый автомобиль Benz и линейка заводов UzAuto Motors.</p>
-                                    </div>
-                                </div>
-                                <div class="info-row">
-                                    <span class="info-icon">🚜</span>
-                                    <div>
-                                        <strong>2 этаж — Сельхозтехника и транспорт:</strong>
-                                        <p>Хлопкоуборочные машины, тракторы ТТЗ и макеты скоростных поездов «Афросиаб».</p>
-                                    </div>
-                                </div>
-                                <div class="info-row">
-                                    <span class="info-icon">⚡</span>
-                                    <div>
-                                        <strong>3 этаж — Интерактивная физика:</strong>
-                                        <p>Катушка Теслы, маятник Фуко, зеркальный лабиринт, генератор Ван де Граафа и комната Эймса.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="museum-side-cards">
-                            <div class="museum-photo-box polytech-bg">
-                                <img src="./img/Ташкентский политехнический музей.png" alt="Политехнический музей" class="museum-cover-img">
-                                <div class="photo-caption">
-                                    <span>Интерактивный зал</span>
-                                    <h4>Наука в действии</h4>
-                                </div>
-                            </div>
-                            <div class="fact-glass-card">
-                                <h4>💡 Знаете ли вы?</h4>
-                                <p>В Политехническом музее представлена точная копия первого в мире самолета братьев Райт, а посетители могут лично зажечь неоновую лампу в руках без проводов!</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <!-- Контент 2: Музей железнодорожной техники -->
-                <div id="railway" class="tab-content">
-                    <div class="museum-showcase">
-                        <div class="museum-info">
-                            <div class="museum-badge">Основан в 1989 году • Под открытым небом</div>
-                            <h3>Музей железнодорожной техники</h3>
-                            <p class="museum-lead">Один из крупнейших железнодорожных музеев мира, созданный в честь 100-летия Среднеазиатской железной дороги.</p>
-                            
-                            <div class="info-items">
-                                <div class="info-row">
-                                    <span class="info-icon">📍</span>
-                                    <div>
-                                        <strong>Адрес и режим работы:</strong>
-                                        <p>ул. Туркистон, 6 (рядом со ст. метро «Ташкент»). Ср–Вс с 09:00 до 18:00.</p>
-                                    </div>
-                                </div>
-                                <div class="info-row">
-                                    <span class="info-icon">🚂</span>
-                                    <div>
-                                        <strong>Коллекция из 13 паровозов:</strong>
-                                        <p>Легендарные паровозы серий «Ов» («Овечка»), «Су», «Эм» и сверхмощный пассажирский «П36» («Генерал»).</p>
-                                    </div>
-                                </div>
-                                <div class="info-row">
-                                    <span class="info-icon">🚆</span>
-                                    <div>
-                                        <strong>Тепловозы и электровозы:</strong>
-                                        <p>18 мощных тепловозов (ТЭ1, ТЭ3, ТЭП60) и 3 электровоза (ВЛ22М, ВЛ60К) с открытыми кабинами.</p>
-                                    </div>
-                                </div>
-                                <div class="info-row">
-                                    <span class="info-icon">🛤️</span>
-                                    <div>
-                                        <strong>Прогулочный поезд:</strong>
-                                        <p>По территории музея курсирует настоящий узкоколейный экскурсионный состав для посетителей.</p>
-                                    </div>
-                                </div>
-                            </div>
-                        </div>
-
-                        <div class="museum-side-cards">
-                            <div class="museum-photo-box railway-bg">
-                                <img src="./img/Паровоз П36 («Генерал»).png" alt="Музей железнодорожной техники" class="museum-cover-img">
-                                <div class="photo-caption">
-                                    <span>Экспозиция под открытым небом</span>
-                                    <h4>Легенды стальных магистралей</h4>
-                                </div>
-                            </div>
-                            <div class="fact-glass-card">
-                                <h4>💡 Знаете ли вы?</h4>
-                                <p>Самый старый экспонат музея — паровоз <strong>Ов-1534</strong>, выпущенный в 1914 году. Он проработал на железных дорогах более 60 лет и до сих пор сохранил оригинальные детали!</p>
-                            </div>
-                        </div>
-                    </div>
-                </div>
+            <h2>Путешествие в мир <span class="gradient-text">техники и истории</span> Узбекистана</h2>
+            <p>Добро пожаловать на интерактивную онлайн-экскурсию! Исследуйте легендарные паровозы, ретро-автомобили и законы физики в двух главных технических музеях Ташкента.</p>
+            
+            <div class="hero-buttons">
+                <a href="#museums" class="btn-primary">Начать экскурсию 🚀</a>
+                <a href="#booklet" class="btn-glass">Открыть буклет туриста 📄</a>
             </div>
-        </section>
 
-        <!-- Галерея экспонатов -->
-        <section id="exhibits" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">КОЛЛЕКЦИЯ ЭКСПОНАТОВ</span>
-                    <h2>Главные жемчужины музеев</h2>
-                    <p>Нажмите на любую карточку, чтобы открыть паспорт экспоната</p>
+            <div class="hero-stats-grid">
+                <div class="stat-card">
+                    <h3>2</h3>
+                    <p>Крупнейших музея</p>
                 </div>
-
-                <div class="filter-bar">
-                    <button class="filter-btn active" data-filter="all">Все экспонаты (6)</button>
-                    <button class="filter-btn" data-filter="polytech">Политехнический музей</button>
-                    <button class="filter-btn" data-filter="railway">Железнодорожный музей</button>
+                <div class="stat-card">
+                    <h3>50+</h3>
+                    <p>Редких экспонатов</p>
                 </div>
-
-                <div id="exhibits-grid" class="grid-3">
-
-                    <!-- 1. ГАЗ-М20 «Победа».png -->
-                    <div class="card exhibit-card"
-                        data-category="polytech"
-                        data-museum="Политехнический музей"
-                        data-title="ГАЗ-М20 «Победа»"
-                        data-year="1946–1958 гг."
-                        data-desc="ГАЗ-М20 «Победа» — символ послевоенного автомобилестроения. Автомобиль отличался высокой прочностью кузова, плавностью хода и обогревом салона, что в 1940-е годы считалось настоящей роскошью."
-                        data-specs="Двигатель: 2.1 л (50 л.с.) • Макс. скорость: 105 км/ч • Вес: 1460 кг">
-                        <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #1e3a8a, #2563eb);">
-                            <img src="./img/ГАЗ-М20 «Победа».png" alt="ГАЗ-М20 «Победа»">
-                            <span class="exhibit-badge-float">Политехнический музей</span>
-                        </div>
-                        <div class="exhibit-body">
-                            <div>
-                                <h3>ГАЗ-М20 «Победа»</h3>
-                                <p>Легендарный ретро-автомобиль с первым в мире серийным кузовом понтонного типа.</p>
-                            </div>
-                            <span class="read-more">Открыть паспорт экспоната →</span>
-                        </div>
-                    </div>
-
-                    <!-- 2. Катушка Теслы.png -->
-                    <div class="card exhibit-card"
-                        data-category="polytech"
-                        data-museum="Политехнический музей"
-                        data-title="Катушка Теслы"
-                        data-year="Изобретена в 1891 г."
-                        data-desc="В зале интерактивной физики Политехнического музея посетители могут наблюдать, как электрические разряды длиной до одного метра пробивают воздух под музыку, демонстрируя передачу энергии без проводов."
-                        data-specs="Напряжение: до 500 000 Вольт • Частота: высокочастотный ток">
-                        <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #4c1d95, #7c3aed);">
-                            <img src="./img/Катушка Теслы.png" alt="Катушка Теслы">
-                            <span class="exhibit-badge-float">Политехнический музей</span>
-                        </div>
-                        <div class="exhibit-body">
-                            <div>
-                                <h3>Катушка Теслы</h3>
-                                <p>Резонансный трансформатор, создающий настоящие электрические молнии высокого напряжения.</p>
-                            </div>
-                            <span class="read-more">Открыть паспорт экспоната →</span>
-                        </div>
-                    </div>
-
-                    <!-- 3. Трактор Т-28Х4 «Узбекистан» музей.png -->
-                    <div class="card exhibit-card"
-                        data-category="polytech"
-                        data-museum="Политехнический музей"
-                        data-title="Трактор Т-28Х4 «Узбекистан»"
-                        data-year="1970-е гг."
-                        data-desc="Специальная модификация трактора с высоким дорожным просветом, разработанная инженерами Узбекистана для бережной обработки хлопковых полей."
-                        data-specs="Завод: ТТЗ (Ташкент) • Мощность: 50 л.с. • Конструкция: 3 колеса">
-                        <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #065f46, #10b981);">
-                            <img src="./img/Трактор Т-28Х4 «Узбекистан» музей.png" alt="Трактор Т-28Х4 «Узбекистан»">
-                            <span class="exhibit-badge-float">Политехнический музей</span>
-                        </div>
-                        <div class="exhibit-body">
-                            <div>
-                                <h3>Трактор Т-28Х4 «Узбекистан»</h3>
-                                <p>Трехколесный хлопководческий трактор, созданный на Ташкентском тракторном заводе.</p>
-                            </div>
-                            <span class="read-more">Открыть паспорт экспоната →</span>
-                        </div>
-                    </div>
-
-                    <!-- 4. Паровоз Ов-1534 («Овечка»).png -->
-                    <div class="card exhibit-card"
-                        data-category="railway"
-                        data-museum="Музей ж/д техники"
-                        data-title="Паровоз Ов-1534 («Овечка»)"
-                        data-year="1914 год выпуска"
-                        data-desc="Паровоз серии «Ов» прозвали в народе «Овечкой». Именно такие локомотивы открывали регулярное железнодорожное движение в Ташкенте более ста лет назад."
-                        data-specs="Скорость: 55 км/ч • Вес: 52 тонны • Топливо: уголь / мазут">
-                        <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #78350f, #d97706);">
-                            <img src="./img/Паровоз Ов-1534 («Овечка»).png" alt="Паровоз Ов-1534 («Овечка»)">
-                            <span class="exhibit-badge-float">Музей ж/д техники</span>
-                        </div>
-                        <div class="exhibit-body">
-                            <div>
-                                <h3>Паровоз Ов-1534 («Овечка»)</h3>
-                                <p>Один из старейших паровозов, соединивших города Средней Азии в начале XX века.</p>
-                            </div>
-                            <span class="read-more">Открыть паспорт экспоната →</span>
-                        </div>
-                    </div>
-
-                    <!-- 5. Паровоз П36 («Генерал»).png -->
-                    <div class="card exhibit-card"
-                        data-category="railway"
-                        data-museum="Музей ж/д техники"
-                        data-title="Паровоз П36 («Генерал»)"
-                        data-year="1956 год выпуска"
-                        data-desc="Свое прозвище «Генерал» локомотив получил за яркие цветные полосы вдоль корпуса. Он развивал скорость до 125 км/ч и считался вершиной паровозостроения."
-                        data-specs="Мощность: 3077 л.с. • Макс. скорость: 125 км/ч • Длина: 29,8 м">
-                        <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #1e293b, #475569);">
-                            <img src="./img/Паровоз П36 («Генерал»).png" alt="Паровоз П36 («Генерал»)">
-                            <span class="exhibit-badge-float">Музей ж/д техники</span>
-                        </div>
-                        <div class="exhibit-body">
-                            <div>
-                                <h3>Паровоз П36 («Генерал»)</h3>
-                                <p>Самый совершенный пассажирский паровоз с характерными цветными полосами.</p>
-                            </div>
-                            <span class="read-more">Открыть паспорт экспоната →</span>
-                        </div>
-                    </div>
-
-                    <!-- 6. Тепловоз ТЭП60.png -->
-                    <div class="card exhibit-card"
-                        data-category="railway"
-                        data-museum="Музей ж/д техники"
-                        data-title="Тепловоз ТЭП60"
-                        data-year="1960-е гг."
-                        data-desc="Тепловоз ТЭП60 обеспечивал скоростные перевозки на магистралях Средней Азии. Посетители музея могут подняться в кабину и рассмотреть пульт машиниста."
-                        data-specs="Мощность: 3000 л.с. • Скорость: 160 км/ч • Вес: 126 тонн">
-                        <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #0f766e, #0d9488);">
-                            <img src="./img/Тепловоз ТЭП60.png" alt="Тепловоз ТЭП60">
-                            <span class="exhibit-badge-float">Музей ж/д техники</span>
-                        </div>
-                        <div class="exhibit-body">
-                            <div>
-                                <h3>Тепловоз ТЭП60</h3>
-                                <p>Скоростной пассажирский тепловоз, пришедший на смену паровым машинам.</p>
-                            </div>
-                            <span class="read-more">Открыть паспорт экспоната →</span>
-                        </div>
-                    </div>
-
+                <div class="stat-card">
+                    <h3>1989</h3>
+                    <p>Год основания ж/д музея</p>
                 </div>
-            </div>
-        </section>
-
-        <!-- Сценарий выступления команды -->
-        <section id="guide-speech" class="section bg-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">РОЛЬ ЭКСКУРСОВОДОВ</span>
-                    <h2>Сценарий выступления команды</h2>
-                    <p>Готовый текст выступления, распределенный между 5 участниками команды</p>
-                </div>
-
-                <div class="speech-timeline">
-                    <div class="speech-card">
-                        <div class="speech-header">
-                            <span class="speaker-num">01</span>
-                            <h4>Участник 1 — Приветствие и введение</h4>
-                        </div>
-                        <p>«Здравствуйте, уважаемые гости и виртуальные туристы! Сегодня наша команда приглашает вас в увлекательное путешествие по техническим музеям Ташкента. Мы покажем вам, как развивалась инженерная мысль в Узбекистане — от первых паровозов начала XX века до современных интерактивных технологий».</p>
-                    </div>
-
-                    <div class="speech-card">
-                        <div class="speech-header">
-                            <span class="speaker-num">02</span>
-                            <h4>Участник 2 — Политехнический музей (Автомобили)</h4>
-                        </div>
-                        <p>«Наша первая остановка — Ташкентский политехнический музей, открытый в 2015 году. На первом этаже мы видим эволюцию транспорта: от легендарного ретро-автомобиля ГАЗ-М20 "Победа" до современных моделей, которые сегодня выпускаются на заводах Узбекистана».</p>
-                    </div>
-
-                    <div class="speech-card">
-                        <div class="speech-header">
-                            <span class="speaker-num">03</span>
-                            <h4>Участник 3 — Политехнический музей (Мир физики)</h4>
-                        </div>
-                        <p>«Поднимаясь на третий этаж, мы попадаем в зал интерактивной физики. Здесь каждый экспонат можно трогать руками! Мы можем увидеть настоящие молнии катушки Теслы, проверить законы гравитации на маятнике Фуко и пройти через зеркальный лабиринт».</p>
-                    </div>
-
-                    <div class="speech-card">
-                        <div class="speech-header">
-                            <span class="speaker-num">04</span>
-                            <h4>Участник 4 — Музей железнодорожной техники</h4>
-                        </div>
-                        <p>«Теперь мы переносимся в Музей железнодорожной техники под открытым небом, основанный в 1989 году. На рельсах здесь стоят более 30 локомотивов. Гордость коллекции — паровоз "Овечка" 1914 года выпуска и мощный пассажирский паровоз П36 по прозвищу "Генерал"».</p>
-                    </div>
-
-                    <div class="speech-card">
-                        <div class="speech-header">
-                            <span class="speaker-num">05</span>
-                            <h4>Участник 5 — Заключение и вручение буклетов</h4>
-                        </div>
-                        <p>«Наша виртуальная экскурсия подходит к концу. Мы подготовили для каждого туриста памятный буклет с адресами, картой маршрута и мини-словарем. Благодарим за внимание и готовы ответить на все ваши вопросы!»</p>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Интерактивный буклет -->
-        <section id="booklet" class="section">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">РАЗДАТОЧНЫЙ МАТЕРИАЛ</span>
-                    <h2>Памятный буклет / Флаер туриста</h2>
-                    <p>Трехсторонний евробуклет — готов к печати на листе А4</p>
-                </div>
-
-                <div class="booklet-wrapper" id="printable-booklet">
-                    <div class="booklet-col">
-                        <div class="booklet-banner">
-                            <span class="booklet-tag">ОФИЦИАЛЬНЫЙ ПУТЕВОДИТЕЛЬ</span>
-                            <h3>ТЕХНИЧЕСКИЕ МУЗЕИ ТАШКЕНТА</h3>
-                        </div>
-                        <p class="booklet-title">Зачем идти в музей?</p>
-                        <ul class="booklet-list">
-                            <li>✨ Живая история техники и науки</li>
-                            <li>🚂 Более 50 редких машин и локомотивов</li>
-                            <li>⚡ Научные опыты своими руками</li>
-                        </ul>
-                        <div class="booklet-tip">
-                            <strong>💡 Совет гида:</strong> Выделите на каждый музей минимум 1,5 часа и обязательно зарядите телефон для фото!
-                        </div>
-                    </div>
-
-                    <div class="booklet-col">
-                        <div class="booklet-museum-block">
-                            <h4>1. Политехнический музей</h4>
-                            <p><strong>📍 Адрес:</strong> ул. Амира Темура, 13</p>
-                            <p><strong>⭐ Хиты:</strong> ГАЗ-М20 «Победа», трактор Т-28Х4, катушка Теслы, зеркальный лабиринт.</p>
-                        </div>
-                        <hr class="booklet-divider">
-                        <div class="booklet-museum-block">
-                            <h4>2. Музей ж/д техники</h4>
-                            <p><strong>📍 Адрес:</strong> ул. Туркистон, 6</p>
-                            <p><strong>⭐ Хиты:</strong> Паровоз «Ов» (1914 г.), паровоз «П36», тепловоз ТЭП60, прогулочный поезд.</p>
-                        </div>
-                    </div>
-
-                    <div class="booklet-col">
-                        <h4>📖 Мини-словарь туриста</h4>
-                        <div class="dict-item">
-                            <strong>Экспонат</strong> — предмет, выставленный в музее для обозрения.
-                        </div>
-                        <div class="dict-item">
-                            <strong>Локомотив</strong> — тяговая машина, движущаяся по рельсам.
-                        </div>
-                        <div class="dict-item">
-                            <strong>Интерактивный</strong> — позволяющий взаимодействовать с объектом.
-                        </div>
-                        <div class="qr-box">
-                            <div class="qr-icon">📲</div>
-                            <div>
-                                <strong>АУДИОГИД 2026</strong>
-                                <small>Сканируйте на входе в музей</small>
-                            </div>
-                        </div>
-                    </div>
-                </div>
-
-                <div class="center-btn">
-                    <button onclick="window.print()" class="btn-primary">🖨️ Распечатать буклет (А4)</button>
-                </div>
-            </div>
-        </section>
-
-        <!-- Интерактивная викторина -->
-        <section id="quiz" class="section bg-alt">
-            <div class="container">
-                <div class="section-header">
-                    <span class="section-tag">ИНТЕРАКТИВ С КЛАССОМ</span>
-                    <h2>Викторина для виртуальных туристов</h2>
-                    <p>Проверьте, насколько внимательно вы слушали экскурсоводов</p>
-                </div>
-
-                <div class="quiz-box" id="quiz-container">
-                    <div id="quiz-question-area">
-                        <div class="quiz-top-bar">
-                            <span id="quiz-progress">Вопрос 1 из 5</span>
-                            <div class="progress-track">
-                                <div id="progress-fill" class="progress-fill"></div>
-                            </div>
-                        </div>
-                        <h3 id="question-text">Загрузка вопроса...</h3>
-                        <div id="options-container" class="options-grid"></div>
-                    </div>
-                    <div id="quiz-result-area" class="hidden">
-                        <div class="result-trophy">🏆</div>
-                        <h3>Экскурсия успешно завершена!</h3>
-                        <p id="score-text"></p>
-                        <button id="restart-quiz" class="btn-primary">Пройти викторину снова</button>
-                    </div>
-                </div>
-            </div>
-        </section>
-
-        <!-- Модальное окно экспоната -->
-        <div id="exhibit-modal" class="modal">
-            <div class="modal-content">
-                <span class="close-modal">&times;</span>
-                <div class="modal-img-header">
-                    <img id="modal-img" src="" alt="Экспонат">
-                </div>
-                <div class="modal-body">
-                    <span id="modal-museum" class="modal-tag"></span>
-                    <h3 id="modal-title"></h3>
-                    <p id="modal-year" class="modal-subtitle"></p>
-                    <p id="modal-desc"></p>
-                    <div class="modal-specs" id="modal-specs"></div>
+                <div class="stat-card">
+                    <h3>100%</h3>
+                    <p>Интерактивный формат</p>
                 </div>
             </div>
         </div>
+    </section>
 
-        <!-- Подвал -->
-        <footer>
-            <div class="container footer-content">
-                <div class="footer-logo">⚙️ ТЕХНО-ГИД UZ</div>
-                <p>Проект по русскому языку (РКИ), 9 класс — СОР-2 (2026–2027)</p>
-                <p class="footer-sub">«Виртуальная экскурсия по техническим музеям Узбекистана»</p>
+    <!-- О проекте -->
+    <section id="about" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">СТРУКТУРА РАБОТЫ</span>
+                <h2>Как устроена наша экскурсия</h2>
+                <p>Командный исследовательский проект учеников 9 класса</p>
             </div>
-        </footer>
+            <div class="grid-3">
+                <div class="card feature-card">
+                    <div class="icon-circle blue-grad">📚</div>
+                    <h3>1. Подборка материала</h3>
+                    <p>Мы собрали точные исторические даты, архивные факты, адреса и технические характеристики уникальных машин Узбекистана.</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="icon-circle gold-grad">🎙️</div>
+                    <h3>2. Выступление гидов</h3>
+                    <p>Каждый участник команды выступает в роли экскурсовода, проводит виртуальных туристов по залам и отвечает на вопросы.</p>
+                </div>
+                <div class="card feature-card">
+                    <div class="icon-circle purple-grad">🎨</div>
+                    <h3>3. Памятный буклет</h3>
+                    <p>Мы создали стильный цифровой путеводитель, который можно распечатать на бумаге и раздать всем гостям экскурсии.</p>
+                </div>
+            </div>
+        </div>
+    </section>
 
-        <script src="script.js"></script>
-    </body>
-    </html>
+    <!-- Раздел Музеев -->
+    <section id="museums" class="section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">МАРШРУТ ЭКСКУРСИИ</span>
+                <h2>Два легендарных музея Ташкента</h2>
+                <p>Переключайтесь между музеями, чтобы изучить их историю, этажи и коллекции</p>
+            </div>
+
+            <div class="tabs-wrapper">
+                <div class="tabs">
+                    <button class="tab-btn active" data-tab="polytech">🏛️ Политехнический музей</button>
+                    <button class="tab-btn" data-tab="railway">🚂 Музей ж/д техники</button>
+                </div>
+            </div>
+
+            <!-- Контент 1: Политехнический музей -->
+            <div id="polytech" class="tab-content active">
+                <div class="museum-showcase">
+                    <div class="museum-info">
+                        <div class="museum-badge">Открыт в 2015 году • 3 этажа науки</div>
+                        <h3>Ташкентский политехнический музей</h3>
+                        <p class="museum-lead">Современный интерактивный научный центр в самом сердце столицы, где историю техники можно не только увидеть, но и протестировать своими руками.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-row">
+                                <span class="info-icon">📍</span>
+                                <div>
+                                    <strong>Адрес и режим работы:</strong>
+                                    <p>ул. Амира Темура, 13 (рядом со сквером). Вт–Вс с 10:00 до 18:00.</p>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-icon">🚗</span>
+                                <div>
+                                    <strong>1 этаж — История мирового автопрома:</strong>
+                                    <p>Ретро-автомобили ГАЗ-М20 «Победа», «Москвич-400», первый автомобиль Benz и линейка заводов UzAuto Motors.</p>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-icon">🚜</span>
+                                <div>
+                                    <strong>2 этаж — Сельхозтехника и транспорт:</strong>
+                                    <p>Хлопкоуборочные машины, тракторы ТТЗ и макеты скоростных поездов «Афросиаб».</p>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-icon">⚡</span>
+                                <div>
+                                    <strong>3 этаж — Интерактивная физика:</strong>
+                                    <p>Катушка Теслы, маятник Фуко, зеркальный лабиринт, генератор Ван де Граафа и комната Эймса.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="museum-side-cards">
+                        <div class="museum-photo-box polytech-bg">
+                            <img src="Ташкентский политехнический музей.png" alt="Политехнический музей" class="museum-cover-img">
+                            <div class="photo-caption">
+                                <span>Интерактивный зал</span>
+                                <h4>Наука в действии</h4>
+                            </div>
+                        </div>
+                        <div class="fact-glass-card">
+                            <h4>💡 Знаете ли вы?</h4>
+                            <p>В Политехническом музее представлена точная копия первого в мире самолета братьев Райт, а посетители могут лично зажечь неоновую лампу в руках без проводов!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- Контент 2: Музей железнодорожной техники -->
+            <div id="railway" class="tab-content">
+                <div class="museum-showcase">
+                    <div class="museum-info">
+                        <div class="museum-badge">Основан в 1989 году • Под открытым небом</div>
+                        <h3>Музей железнодорожной техники</h3>
+                        <p class="museum-lead">Один из крупнейших железнодорожных музеев мира, созданный в честь 100-летия Среднеазиатской железной дороги.</p>
+                        
+                        <div class="info-items">
+                            <div class="info-row">
+                                <span class="info-icon">📍</span>
+                                <div>
+                                    <strong>Адрес и режим работы:</strong>
+                                    <p>ул. Туркистон, 6 (рядом со ст. метро «Ташкент»). Ср–Вс с 09:00 до 18:00.</p>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-icon">🚂</span>
+                                <div>
+                                    <strong>Коллекция из 13 паровозов:</strong>
+                                    <p>Легендарные паровозы серий «Ов» («Овечка»), «Су», «Эм» и сверхмощный пассажирский «П36» («Генерал»).</p>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-icon">🚆</span>
+                                <div>
+                                    <strong>Тепловозы и электровозы:</strong>
+                                    <p>18 мощных тепловозов (ТЭ1, ТЭ3, ТЭП60) и 3 электровоза (ВЛ22М, ВЛ60К) с открытыми кабинами.</p>
+                                </div>
+                            </div>
+                            <div class="info-row">
+                                <span class="info-icon">🛤️</span>
+                                <div>
+                                    <strong>Прогулочный поезд:</strong>
+                                    <p>По территории музея курсирует настоящий узкоколейный экскурсионный состав для посетителей.</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                    <div class="museum-side-cards">
+                        <div class="museum-photo-box railway-bg">
+                            <img src="Паровоз П36 («Генерал»).png" alt="Музей железнодорожной техники" class="museum-cover-img">
+                            <div class="photo-caption">
+                                <span>Экспозиция под открытым небом</span>
+                                <h4>Легенды стальных магистралей</h4>
+                            </div>
+                        </div>
+                        <div class="fact-glass-card">
+                            <h4>💡 Знаете ли вы?</h4>
+                            <p>Самый старый экспонат музея — паровоз <strong>Ов-1534</strong>, выпущенный в 1914 году. Он проработал на железных дорогах более 60 лет и до сих пор сохранил оригинальные детали!</p>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Галерея экспонатов -->
+    <section id="exhibits" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">КОЛЛЕКЦИЯ ЭКСПОНАТОВ</span>
+                <h2>Главные жемчужины музеев</h2>
+                <p>Нажмите на любую карточку, чтобы открыть паспорт экспоната</p>
+            </div>
+
+            <div class="filter-bar">
+                <button class="filter-btn active" data-filter="all">Все экспонаты (6)</button>
+                <button class="filter-btn" data-filter="polytech">Политехнический музей</button>
+                <button class="filter-btn" data-filter="railway">Железнодорожный музей</button>
+            </div>
+
+            <div id="exhibits-grid" class="grid-3">
+
+                <!-- 1. ГАЗ-М20 «Победа».png -->
+                <div class="card exhibit-card"
+                     data-category="polytech"
+                     data-museum="Политехнический музей"
+                     data-title="ГАЗ-М20 «Победа»"
+                     data-year="1946–1958 гг."
+                     data-desc="ГАЗ-М20 «Победа» — символ послевоенного автомобилестроения. Автомобиль отличался высокой прочностью кузова, плавностью хода и обогревом салона, что в 1940-е годы считалось настоящей роскошью."
+                     data-specs="Двигатель: 2.1 л (50 л.с.) • Макс. скорость: 105 км/ч • Вес: 1460 кг">
+                    <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #1e3a8a, #2563eb);">
+                        <img src="ГАЗ-М20 «Победа».png" alt="ГАЗ-М20 «Победа»">
+                        <span class="exhibit-badge-float">Политехнический музей</span>
+                    </div>
+                    <div class="exhibit-body">
+                        <div>
+                            <h3>ГАЗ-М20 «Победа»</h3>
+                            <p>Легендарный ретро-автомобиль с первым в мире серийным кузовом понтонного типа.</p>
+                        </div>
+                        <span class="read-more">Открыть паспорт экспоната →</span>
+                    </div>
+                </div>
+
+                <!-- 2. Катушка Теслы.png -->
+                <div class="card exhibit-card"
+                     data-category="polytech"
+                     data-museum="Политехнический музей"
+                     data-title="Катушка Теслы"
+                     data-year="Изобретена в 1891 г."
+                     data-desc="В зале интерактивной физики Политехнического музея посетители могут наблюдать, как электрические разряды длиной до одного метра пробивают воздух под музыку, демонстрируя передачу энергии без проводов."
+                     data-specs="Напряжение: до 500 000 Вольт • Частота: высокочастотный ток">
+                    <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #4c1d95, #7c3aed);">
+                        <img src="Катушка Теслы.png" alt="Катушка Теслы">
+                        <span class="exhibit-badge-float">Политехнический музей</span>
+                    </div>
+                    <div class="exhibit-body">
+                        <div>
+                            <h3>Катушка Теслы</h3>
+                            <p>Резонансный трансформатор, создающий настоящие электрические молнии высокого напряжения.</p>
+                        </div>
+                        <span class="read-more">Открыть паспорт экспоната →</span>
+                    </div>
+                </div>
+
+                <!-- 3. Трактор Т-28Х4 «Узбекистан» музей.png -->
+                <div class="card exhibit-card"
+                     data-category="polytech"
+                     data-museum="Политехнический музей"
+                     data-title="Трактор Т-28Х4 «Узбекистан»"
+                     data-year="1970-е гг."
+                     data-desc="Специальная модификация трактора с высоким дорожным просветом, разработанная инженерами Узбекистана для бережной обработки хлопковых полей."
+                     data-specs="Завод: ТТЗ (Ташкент) • Мощность: 50 л.с. • Конструкция: 3 колеса">
+                    <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #065f46, #10b981);">
+                        <img src="Трактор Т-28Х4 «Узбекистан» музей.png" alt="Трактор Т-28Х4 «Узбекистан»">
+                        <span class="exhibit-badge-float">Политехнический музей</span>
+                    </div>
+                    <div class="exhibit-body">
+                        <div>
+                            <h3>Трактор Т-28Х4 «Узбекистан»</h3>
+                            <p>Трехколесный хлопководческий трактор, созданный на Ташкентском тракторном заводе.</p>
+                        </div>
+                        <span class="read-more">Открыть паспорт экспоната →</span>
+                    </div>
+                </div>
+
+                <!-- 4. Паровоз Ов-1534 («Овечка»).png -->
+                <div class="card exhibit-card"
+                     data-category="railway"
+                     data-museum="Музей ж/д техники"
+                     data-title="Паровоз Ов-1534 («Овечка»)"
+                     data-year="1914 год выпуска"
+                     data-desc="Паровоз серии «Ов» прозвали в народе «Овечкой». Именно такие локомотивы открывали регулярное железнодорожное движение в Ташкенте более ста лет назад."
+                     data-specs="Скорость: 55 км/ч • Вес: 52 тонны • Топливо: уголь / мазут">
+                    <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #78350f, #d97706);">
+                        <img src="Паровоз Ов-1534 («Овечка»).png" alt="Паровоз Ов-1534 («Овечка»)">
+                        <span class="exhibit-badge-float">Музей ж/д техники</span>
+                    </div>
+                    <div class="exhibit-body">
+                        <div>
+                            <h3>Паровоз Ов-1534 («Овечка»)</h3>
+                            <p>Один из старейших паровозов, соединивших города Средней Азии в начале XX века.</p>
+                        </div>
+                        <span class="read-more">Открыть паспорт экспоната →</span>
+                    </div>
+                </div>
+
+                <!-- 5. Паровоз П36 («Генерал»).png -->
+                <div class="card exhibit-card"
+                     data-category="railway"
+                     data-museum="Музей ж/д техники"
+                     data-title="Паровоз П36 («Генерал»)"
+                     data-year="1956 год выпуска"
+                     data-desc="Свое прозвище «Генерал» локомотив получил за яркие цветные полосы вдоль корпуса. Он развивал скорость до 125 км/ч и считался вершиной паровозостроения."
+                     data-specs="Мощность: 3077 л.с. • Макс. скорость: 125 км/ч • Длина: 29,8 м">
+                    <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #1e293b, #475569);">
+                        <img src="Паровоз П36 («Генерал»).png" alt="Паровоз П36 («Генерал»)">
+                        <span class="exhibit-badge-float">Музей ж/д техники</span>
+                    </div>
+                    <div class="exhibit-body">
+                        <div>
+                            <h3>Паровоз П36 («Генерал»)</h3>
+                            <p>Самый совершенный пассажирский паровоз с характерными цветными полосами.</p>
+                        </div>
+                        <span class="read-more">Открыть паспорт экспоната →</span>
+                    </div>
+                </div>
+
+                <!-- 6. Тепловоз ТЭП60.png -->
+                <div class="card exhibit-card"
+                     data-category="railway"
+                     data-museum="Музей ж/д техники"
+                     data-title="Тепловоз ТЭП60"
+                     data-year="1960-е гг."
+                     data-desc="Тепловоз ТЭП60 обеспечивал скоростные перевозки на магистралях Средней Азии. Посетители музея могут подняться в кабину и рассмотреть пульт машиниста."
+                     data-specs="Мощность: 3000 л.с. • Скорость: 160 км/ч • Вес: 126 тонн">
+                    <div class="exhibit-img-wrap" style="background: linear-gradient(135deg, #0f766e, #0d9488);">
+                        <img src="Тепловоз ТЭП60.png" alt="Тепловоз ТЭП60">
+                        <span class="exhibit-badge-float">Музей ж/д техники</span>
+                    </div>
+                    <div class="exhibit-body">
+                        <div>
+                            <h3>Тепловоз ТЭП60</h3>
+                            <p>Скоростной пассажирский тепловоз, пришедший на смену паровым машинам.</p>
+                        </div>
+                        <span class="read-more">Открыть паспорт экспоната →</span>
+                    </div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!-- Сценарий выступления команды -->
+    <section id="guide-speech" class="section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">РОЛЬ ЭКСКУРСОВОДОВ</span>
+                <h2>Сценарий выступления команды</h2>
+                <p>Готовый текст выступления, распределенный между 5 участниками команды</p>
+            </div>
+
+            <div class="speech-timeline">
+                <div class="speech-card">
+                    <div class="speech-header">
+                        <span class="speaker-num">01</span>
+                        <h4>Участник 1 — Приветствие и введение</h4>
+                    </div>
+                    <p>«Здравствуйте, уважаемые гости и виртуальные туристы! Сегодня наша команда приглашает вас в увлекательное путешествие по техническим музеям Ташкента. Мы покажем вам, как развивалась инженерная мысль в Узбекистане — от первых паровозов начала XX века до современных интерактивных технологий».</p>
+                </div>
+
+                <div class="speech-card">
+                    <div class="speech-header">
+                        <span class="speaker-num">02</span>
+                        <h4>Участник 2 — Политехнический музей (Автомобили)</h4>
+                    </div>
+                    <p>«Наша первая остановка — Ташкентский политехнический музей, открытый в 2015 году. На первом этаже мы видим эволюцию транспорта: от легендарного ретро-автомобиля ГАЗ-М20 "Победа" до современных моделей, которые сегодня выпускаются на заводах Узбекистана».</p>
+                </div>
+
+                <div class="speech-card">
+                    <div class="speech-header">
+                        <span class="speaker-num">03</span>
+                        <h4>Участник 3 — Политехнический музей (Мир физики)</h4>
+                    </div>
+                    <p>«Поднимаясь на третий этаж, мы попадаем в зал интерактивной физики. Здесь каждый экспонат можно трогать руками! Мы можем увидеть настоящие молнии катушки Теслы, проверить законы гравитации на маятнике Фуко и пройти через зеркальный лабиринт».</p>
+                </div>
+
+                <div class="speech-card">
+                    <div class="speech-header">
+                        <span class="speaker-num">04</span>
+                        <h4>Участник 4 — Музей железнодорожной техники</h4>
+                    </div>
+                    <p>«Теперь мы переносимся в Музей железнодорожной техники под открытым небом, основанный в 1989 году. На рельсах здесь стоят более 30 локомотивов. Гордость коллекции — паровоз "Овечка" 1914 года выпуска и мощный пассажирский паровоз П36 по прозвищу "Генерал"».</p>
+                </div>
+
+                <div class="speech-card">
+                    <div class="speech-header">
+                        <span class="speaker-num">05</span>
+                        <h4>Участник 5 — Заключение и вручение буклетов</h4>
+                    </div>
+                    <p>«Наша виртуальная экскурсия подходит к концу. Мы подготовили для каждого туриста памятный буклет с адресами, картой маршрута и мини-словарем. Благодарим за внимание и готовы ответить на все ваши вопросы!»</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивный буклет -->
+    <section id="booklet" class="section">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">РАЗДАТОЧНЫЙ МАТЕРИАЛ</span>
+                <h2>Памятный буклет / Флаер туриста</h2>
+                <p>Трехсторонний евробуклет — готов к печати на листе А4</p>
+            </div>
+
+            <div class="booklet-wrapper" id="printable-booklet">
+                <div class="booklet-col">
+                    <div class="booklet-banner">
+                        <span class="booklet-tag">ОФИЦИАЛЬНЫЙ ПУТЕВОДИТЕЛЬ</span>
+                        <h3>ТЕХНИЧЕСКИЕ МУЗЕИ ТАШКЕНТА</h3>
+                    </div>
+                    <p class="booklet-title">Зачем идти в музей?</p>
+                    <ul class="booklet-list">
+                        <li>✨ Живая история техники и науки</li>
+                        <li>🚂 Более 50 редких машин и локомотивов</li>
+                        <li>⚡ Научные опыты своими руками</li>
+                    </ul>
+                    <div class="booklet-tip">
+                        <strong>💡 Совет гида:</strong> Выделите на каждый музей минимум 1,5 часа и обязательно зарядите телефон для фото!
+                    </div>
+                </div>
+
+                <div class="booklet-col">
+                    <div class="booklet-museum-block">
+                        <h4>1. Политехнический музей</h4>
+                        <p><strong>📍 Адрес:</strong> ул. Амира Темура, 13</p>
+                        <p><strong>⭐ Хиты:</strong> ГАЗ-М20 «Победа», трактор Т-28Х4, катушка Теслы, зеркальный лабиринт.</p>
+                    </div>
+                    <hr class="booklet-divider">
+                    <div class="booklet-museum-block">
+                        <h4>2. Музей ж/д техники</h4>
+                        <p><strong>📍 Адрес:</strong> ул. Туркистон, 6</p>
+                        <p><strong>⭐ Хиты:</strong> Паровоз «Ов» (1914 г.), паровоз «П36», тепловоз ТЭП60, прогулочный поезд.</p>
+                    </div>
+                </div>
+
+                <div class="booklet-col">
+                    <h4>📖 Мини-словарь туриста</h4>
+                    <div class="dict-item">
+                        <strong>Экспонат</strong> — предмет, выставленный в музее для обозрения.
+                    </div>
+                    <div class="dict-item">
+                        <strong>Локомотив</strong> — тяговая машина, движущаяся по рельсам.
+                    </div>
+                    <div class="dict-item">
+                        <strong>Интерактивный</strong> — позволяющий взаимодействовать с объектом.
+                    </div>
+                    <div class="qr-box">
+                        <div class="qr-icon">📲</div>
+                        <div>
+                            <strong>АУДИОГИД 2026</strong>
+                            <small>Сканируйте на входе в музей</small>
+                        </div>
+                    </div>
+                </div>
+            </div>
+
+            <div class="center-btn">
+                <button onclick="window.print()" class="btn-primary">🖨️ Распечатать буклет (А4)</button>
+            </div>
+        </div>
+    </section>
+
+    <!-- Интерактивная викторина -->
+    <section id="quiz" class="section bg-alt">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">ИНТЕРАКТИВ С КЛАССОМ</span>
+                <h2>Викторина для виртуальных туристов</h2>
+                <p>Проверьте, насколько внимательно вы слушали экскурсоводов</p>
+            </div>
+
+            <div class="quiz-box" id="quiz-container">
+                <div id="quiz-question-area">
+                    <div class="quiz-top-bar">
+                        <span id="quiz-progress">Вопрос 1 из 5</span>
+                        <div class="progress-track">
+                            <div id="progress-fill" class="progress-fill"></div>
+                        </div>
+                    </div>
+                    <h3 id="question-text">Загрузка вопроса...</h3>
+                    <div id="options-container" class="options-grid"></div>
+                </div>
+                <div id="quiz-result-area" class="hidden">
+                    <div class="result-trophy">🏆</div>
+                    <h3>Экскурсия успешно завершена!</h3>
+                    <p id="score-text"></p>
+                    <button id="restart-quiz" class="btn-primary">Пройти викторину снова</button>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- Модальное окно экспоната -->
+    <div id="exhibit-modal" class="modal">
+        <div class="modal-content">
+            <span class="close-modal">&times;</span>
+            <div class="modal-img-header">
+                <img id="modal-img" src="" alt="Экспонат">
+            </div>
+            <div class="modal-body">
+                <span id="modal-museum" class="modal-tag"></span>
+                <h3 id="modal-title"></h3>
+                <p id="modal-year" class="modal-subtitle"></p>
+                <p id="modal-desc"></p>
+                <div class="modal-specs" id="modal-specs"></div>
+            </div>
+        </div>
+    </div>
+
+    <!-- Подвал -->
+    <footer>
+        <div class="container footer-content">
+            <div class="footer-logo">⚙️ ТЕХНО-ГИД UZ</div>
+            <p>Проект по русскому языку (РКИ), 9 класс — СОР-2 (2026–2027)</p>
+            <p class="footer-sub">«Виртуальная экскурсия по техническим музеям Узбекистана»</p>
+        </div>
+    </footer>
+
+    <script src="script.js"></script>
+</body>
+</html>
